@@ -1,0 +1,10 @@
+services:
+  scrapper:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: scrapper:local
+    # Descomente para desenvolvimento com hot-reload no host:
+    # volumes:
+    #   - .:/app
+    command: python main.py
